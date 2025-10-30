@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasks-To Done</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>To Done</h1>
+  </header>
+
+  <main>
+  <form class="task-form">
+    <div class="task-inputs">
+      <label for="task-title">Enter Task Name <span style="color:red">*</span></label>
+      <input type="text" id="task-title" name="task-title" placeholder="Enter Task Name"/>
+
+      <label for="task-desc">Task description</label>
+      <input id="task-desc" type="text" placeholder="Enter Task Description"/>
+
+      <label for="task-due">Due date</label>
+      <input id="task-due" type="date"/>
+    </div>
+    <div class="button">
+        <button type="submit" class="task-submit">Submit</button>
+        <button type="button" id ="deleteTaskButton">Delete Task</button>
+        <button type="button" id = "showTasksButton">show All Tasks</button>
+
+    </div>
+    <div id="message" style="color: red; margin: 10px 0;"></div>
+  </form>
+  
+
+  <form class = "MyTasks">
+      <ul id="task-list"></ul>
+
+  </form>
+  
+  </main>
+
+  <footer>
+    <p>© 2025 Yousef Alomari</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
